@@ -1,0 +1,10 @@
+{
+  "description": "redis-ha Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "redis-ha",
+    "repo": "https://dandydeveloper.github.io/charts",
+    "versionLimit": 4
+  }
+}
